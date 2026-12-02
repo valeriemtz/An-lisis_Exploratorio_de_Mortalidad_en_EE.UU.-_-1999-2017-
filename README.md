@@ -2,7 +2,9 @@
 
 Dashboard interactivo para el análisis exploratorio de datos de mortalidad en Estados Unidos (1999–2017), desarrollado con R y Shiny. Los datos provienen del **National Center for Health Statistics (NCHS)**, rama estadística del CDC.
 
-🔗 **App desplegada:** https://8nv3b6-valerie-mart0nez.shinyapps.io/app_fix2/
+🔗 **App desplegada:** 
+https://8nv3b6-valerie-mart0nez.shinyapps.io/app_fix2/
+https://nchs-dteam8.onrender.com/
 
 ---
 
